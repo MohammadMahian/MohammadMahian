@@ -1,11 +1,10 @@
-<h1 align="center">Hi, I'm Mohammad Mahian 👋</h1>
-
 <p align="center">
-  <b>Biochemistry &amp; Biotechnology student · Front-end web developer</b><br/>
-  বায়োকেমিস্ট্রি ও বায়োটেকনোলজির শিক্ষার্থী, ওয়েব ডেভেলপমেন্ট নিয়ে কাজ করি
+  <img src="assets/banner.svg" alt="Mohammad Mahian · Biochemistry & Biotechnology Student · Front-end Developer" width="100%" />
 </p>
 
----
+<p align="center">
+  বায়োকেমিস্ট্রি ও বায়োটেকনোলজির শিক্ষার্থী · ওয়েব ডেভেলপমেন্ট নিয়ে কাজ করি
+</p>
 
 ### 🧬 About me
 
@@ -25,12 +24,17 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-### 🚀 Current project
+### 🚀 Featured project: QuestionLens
 
-**QuestionLens** — turns photos of exam questions into clean, editable questions.
-Upload pages of a question paper or textbook, and it detects every question (MCQ, creative, short, fill-in-the-blank, true/false) with options, answers and marks, saves them to a question bank and builds a printable question paper (PDF / Word). Works offline in the browser with Bangla + English OCR, with an optional AI mode.
+Turns photos of exam questions into clean, editable questions. Upload pages of a question paper or textbook, and it detects every question (MCQ, creative, short, fill-in-the-blank, true/false) with options, answers and marks, saves them to a question bank and builds a printable question paper (PDF / Word). It runs offline in the browser with Bangla + English OCR, and has an optional AI mode powered by Claude.
 
-`React` · `TypeScript` · `Tailwind CSS` · `Vite` · `Tesseract.js` · `Claude API`
+<p align="center">
+  <img src="assets/questionlens.jpg" alt="QuestionLens: reviewing questions detected from a photo" width="90%" />
+</p>
+
+<p align="center">
+  <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Vite</code> · <code>Tesseract.js</code> · <code>Claude API</code>
+</p>
 
 ---
 
