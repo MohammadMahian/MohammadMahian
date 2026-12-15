@@ -31,7 +31,7 @@ I study Biochemistry and Biotechnology, and I build web apps on the side. I work
 A web app for teachers and students. You upload photos of exam papers or textbook pages and it pulls out the questions (MCQ, creative, short answer, fill in the blank, true/false) with their options, answers and marks. You can edit them, keep them in a question bank and export a question paper as PDF or Word. OCR runs in the browser for Bangla and English, and there's an optional AI mode for hard-to-read pages.
 
 <p align="center">
-  <img src="assets/questionlens.jpg" alt="QuestionLens review screen" width="90%" />
+  <a href="https://github.com/MohammadMahian/QuestionLens-App"><img src="assets/questionlens.jpg" alt="QuestionLens review screen" width="90%" /></a>
 </p>
 
-Built with React, TypeScript, Tailwind CSS, Vite, Tesseract.js and the Claude API.
+Built with React, TypeScript, Tailwind CSS, Vite, Tesseract.js and the Claude API. Code: [MohammadMahian/QuestionLens-App](https://github.com/MohammadMahian/QuestionLens-App)
