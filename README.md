@@ -1,19 +1,12 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Mohammad Mahian · Biochemistry & Biotechnology Student · Full-stack Developer" width="100%" />
+  <img src="assets/banner.svg" alt="Mohammad Mahian, Biochemistry & Biotechnology student and full-stack developer" width="100%" />
 </p>
 
-<p align="center">
-  বায়োকেমিস্ট্রি ও বায়োটেকনোলজির শিক্ষার্থী · ফুলস্ট্যাক ওয়েব ডেভেলপার
-</p>
+### About me
 
-### 🧬 About me
+I study Biochemistry and Biotechnology, and I build web apps on the side. I work across the full stack: React and TypeScript on the front end, Node.js and MongoDB on the back end. I'm most interested in software that helps with studying and science.
 
-- 🎓 Studying **Biochemistry and Biotechnology**
-- 💻 Full-stack web developer: **React, TypeScript and Tailwind CSS** on the front end, **Node.js and MongoDB** on the back end
-- 🔬 Interested in where science meets software: tools that make learning and lab work easier
-- 🌱 Always learning and building
-
-### 🛠️ Tech stack
+### Tech stack
 
 **Front end**
 
@@ -26,25 +19,19 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-**Back end &amp; database**
+**Back end and database**
 
 <p>
   <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
 </p>
 
-### 🚀 Featured project: QuestionLens
+### Current project: QuestionLens
 
-Turns photos of exam questions into clean, editable questions. Upload pages of a question paper or textbook, and it detects every question (MCQ, creative, short, fill-in-the-blank, true/false) with options, answers and marks, saves them to a question bank and builds a printable question paper (PDF / Word). It runs offline in the browser with Bangla + English OCR, and has an optional AI mode powered by Claude.
-
-<p align="center">
-  <img src="assets/questionlens.jpg" alt="QuestionLens: reviewing questions detected from a photo" width="90%" />
-</p>
+A web app for teachers and students. You upload photos of exam papers or textbook pages and it pulls out the questions (MCQ, creative, short answer, fill in the blank, true/false) with their options, answers and marks. You can edit them, keep them in a question bank and export a question paper as PDF or Word. OCR runs in the browser for Bangla and English, and there's an optional AI mode for hard-to-read pages.
 
 <p align="center">
-  <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Vite</code> · <code>Tesseract.js</code> · <code>Claude API</code>
+  <img src="assets/questionlens.jpg" alt="QuestionLens review screen" width="90%" />
 </p>
 
----
-
-<p align="center"><i>Thanks for visiting! ⭐</i></p>
+Built with React, TypeScript, Tailwind CSS, Vite, Tesseract.js and the Claude API.
