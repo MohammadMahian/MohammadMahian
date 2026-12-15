@@ -1,19 +1,21 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Mohammad Mahian · Biochemistry & Biotechnology Student · Front-end Developer" width="100%" />
+  <img src="assets/banner.svg" alt="Mohammad Mahian · Biochemistry & Biotechnology Student · Full-stack Developer" width="100%" />
 </p>
 
 <p align="center">
-  বায়োকেমিস্ট্রি ও বায়োটেকনোলজির শিক্ষার্থী · ওয়েব ডেভেলপমেন্ট নিয়ে কাজ করি
+  বায়োকেমিস্ট্রি ও বায়োটেকনোলজির শিক্ষার্থী · ফুলস্ট্যাক ওয়েব ডেভেলপার
 </p>
 
 ### 🧬 About me
 
 - 🎓 Studying **Biochemistry and Biotechnology**
-- 💻 Building web apps with **React, TypeScript and Tailwind CSS**
+- 💻 Full-stack web developer: **React, TypeScript and Tailwind CSS** on the front end, **Node.js and MongoDB** on the back end
 - 🔬 Interested in where science meets software: tools that make learning and lab work easier
 - 🌱 Always learning and building
 
 ### 🛠️ Tech stack
+
+**Front end**
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -22,6 +24,13 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
+
+**Back end &amp; database**
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
 </p>
 
 ### 🚀 Featured project: QuestionLens
